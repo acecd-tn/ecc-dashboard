@@ -1,0 +1,97 @@
+{
+  "report_date": "2026-12-03",
+  "generated_at": "2026-12-04T05:13:12-05:00",
+  "calls_911": {
+    "answered": 58,
+    "abandoned": 3,
+    "abandon_rate_pct": 4.92
+  },
+  "admin_calls": 236,
+  "outbound_calls": 86,
+  "total_volume": 383,
+  "answered_within_pct": {
+    "10": 93.44,
+    "15": 98.36,
+    "20": 100.0
+  },
+  "hourly": {
+    "calls_911": [
+      4,
+      4,
+      0,
+      0,
+      1,
+      0,
+      1,
+      2,
+      1,
+      3,
+      1,
+      2,
+      1,
+      2,
+      8,
+      1,
+      5,
+      3,
+      12,
+      4,
+      1,
+      0,
+      0,
+      2
+    ],
+    "admin": [
+      4,
+      5,
+      2,
+      2,
+      5,
+      3,
+      4,
+      11,
+      10,
+      16,
+      24,
+      17,
+      25,
+      15,
+      18,
+      7,
+      6,
+      12,
+      15,
+      12,
+      11,
+      4,
+      2,
+      6
+    ]
+  },
+  "busiest_hour": {
+    "hour": 18,
+    "calls": 27
+  },
+  "shifts": {
+    "day": {
+      "hours": "0700-1900",
+      "answered": 41,
+      "avg_duration_seconds": 115.1,
+      "answered_within_pct": {
+        "10": 90.24,
+        "15": 97.56,
+        "20": 100.0
+      }
+    },
+    "night": {
+      "hours": "1900-0700",
+      "answered": 17,
+      "avg_duration_seconds": 173.6,
+      "answered_within_pct": {
+        "10": 100.0,
+        "15": 100.0,
+        "20": 100.0
+      }
+    }
+  }
+}
