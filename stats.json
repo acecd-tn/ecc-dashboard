@@ -10,9 +10,9 @@
   "outbound_calls": 71,
   "total_volume": 255,
   "answered_within_pct": {
-    "10": 95.92,
-    "15": 97.96,
-    "20": 97.96
+    "10": 95.45,
+    "15": 97.73,
+    "20": 97.73
   },
   "hourly": {
     "calls_911": [
